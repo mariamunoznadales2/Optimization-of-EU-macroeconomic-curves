@@ -114,8 +114,11 @@ It presents a complete workflow integrating:
 
 ## Repository Structure
 /project-root
+
 │── README.md ← You are here
+
 │── CASO 1 MMN.pdf
+
 │── A strategic view on the economic and inflation environment in the euro area.pdf
 
 
